@@ -3,21 +3,33 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Farm Log</title>
-<meta name="apple-mobile-web-app-title" content="Farm Log">
+<title>Farm Logs</title>
+<meta name="apple-mobile-web-app-title" content="Farm Logs">
 <link rel="apple-touch-icon" href="../labels/logo.png">
 <link rel="icon" href="../labels/logo.png">
-<!-- Current Farm Log form. When moving to a new Airtable base, change FORM below (and the meta refresh). -->
-<meta http-equiv="refresh" content="0; url=https://airtable.com/appNiVD7IQ56jpfbw/pagt6KP5KUwba6LZd/form">
-<style>body{font-family:system-ui,sans-serif;background:#f7f1e6;color:#5a4630;text-align:center;padding:3em 1em}a{color:#8B7348;font-weight:bold}</style>
+<style>
+  body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:#f7f1e6;color:#4F3B22}
+  header{background:#4F3B22;color:#F9F2E0;padding:18px 16px;display:flex;align-items:center;gap:12px}
+  header img{height:40px}
+  header h1{font-size:18px;margin:0;font-weight:800}
+  main{padding:20px 16px;max-width:480px;margin:0 auto}
+  a.btn{display:block;text-decoration:none;background:#fff;border:3px solid #4F3B22;border-radius:14px;
+        padding:20px 18px;margin:0 0 16px;color:#4F3B22}
+  a.btn b{display:block;font-size:26px;font-weight:900;letter-spacing:.5px}
+  a.btn span{display:block;font-size:15px;margin-top:6px;line-height:1.35}
+  a.btn.primary{background:#4F3B22;color:#F9F2E0}
+  p.note{font-size:14px;line-height:1.4}
+</style>
 </head>
 <body>
-<p>Binubuksan ang Farm Log form…</p>
-<p><a id="go" href="https://airtable.com/appNiVD7IQ56jpfbw/pagt6KP5KUwba6LZd/form">Pindutin dito kung hindi bumukas</a></p>
-<script>
-var FORM="https://airtable.com/appNiVD7IQ56jpfbw/pagt6KP5KUwba6LZd/form";
-document.getElementById("go").href=FORM;
-location.replace(FORM);
-</script>
+<header><img src="../labels/logo.png" alt=""><h1>Essentialist Vegetable Farm</h1></header>
+<main>
+  <!-- CURRENT FORMS (Farming 11). When moving to a new Airtable base, change the two links below. -->
+  <a class="btn primary" href="https://airtable.com/appNiVD7IQ56jpfbw/pag8CHz3QPfQhpRiB/form">
+    <b>TIME LOG</b><span>Oras ng trabaho: lahat ng ginawa (dilig, net, linis, harvest, admin, Airbnb).</span></a>
+  <a class="btn" href="https://airtable.com/appNiVD7IQ56jpfbw/pagt6KP5KUwba6LZd/form">
+    <b>FARM LOG</b><span>Gawain sa plot: weeding, thinning, hilling up, pruning, pagtatanim, spray. Kailangan ang Plot at Crop.</span></a>
+  <p class="note">Unahin ang Time Log. Kung may ginawa sa plot, mag-log din sa Farm Log.</p>
+</main>
 </body>
 </html>
