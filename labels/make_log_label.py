@@ -55,19 +55,19 @@ def draw(c, color):
 
     area_w = qx - inner_l - 6 * mm
     top = rule_y - 10 * mm
-    t1 = "FARM"; t2 = "LOG"
-    s = fit(t1, 90, area_w)
+    t1 = "TIME LOG"; t2 = "FARM LOG"
+    s = fit(t2, 90, area_w)
     c.setFont("ArchivoBlack", s)
     c.drawString(inner_l, top - s * 0.72, t1)
     c.drawString(inner_l, top - s * 0.72 - s * 0.95, t2)
     y = top - s * 0.72 - s * 0.95 - 12 * mm
-    for line, sz in (("I-scan para mag-log", 15), ("ng gawain sa plot.", 15),
-                     ("Dilig, net, linis:", 11), ("Time Log lang.", 11)):
+    for line, sz in (("I-scan para mag-log", 15), ("ng oras at gawain.", 15),
+                     ("Unahin ang Time Log.", 11), ("Plot work: Farm Log din.", 11)):
         sz = fit(line, sz, area_w)
         c.setFont("ArchivoBlack", sz); c.drawString(inner_l, y, line); y -= sz * 1.35
-        if line.endswith("plot."): y -= 3 * mm
+        if line.endswith("gawain."): y -= 3 * mm
 
-    line = "Scan to log farm work"
+    line = "Scan to log your work"
     sz = fit(line, 11, qs)
     c.setFont("ArchivoBlack", sz)
     c.drawString(qx + (qs - pdfmetrics.stringWidth(line, "ArchivoBlack", sz)) / 2, inner_b + 1 * mm, line)
